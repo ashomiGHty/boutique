@@ -26,3 +26,5 @@ a {text-decoration: none;}
     .nav-item:hover svg{filter:brightness(0)saturate(100%)
     invert(29%)sepia(98%)saturate(2476%)hue-rotate(210deg)
     brightness(95%) contrast(101%);}
+    .bottom-nav{position: fixed; bottom: 0; 
+        left: 0;width: 100%;}
