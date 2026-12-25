@@ -1,0 +1,28 @@
+body{font-family: Arial;background:
+ #ffffff;margin: 0;padding: 0;}
+nav svg{width: 38px; height: 38px;}
+nav img{width: auto; height: 33px; filter: drop-shadow(0.1px 
+    0 white) drop-shadow(0.1px 0 white) drop-shadow(0 
+    0.1px white)drop-shadow(0 0.1px rgb(255, 255, 255));
+    display: flex;gap: 20px;display: block;}
+nav{display: flex; align-items:stretch;gap: 70px;
+    flex-wrap: nowrap;position: fixed;bottom: 5px;left: 50%;
+transform: translateX(-50%);background: #1c1c1e;
+padding:12px 28px;border-radius: 900px 900px 900px;
+box-shadow:0 8px 24px rgba(0,0,0,0.35);z-index: 1000;}
+.nav-item span{color: white;font-size: 13px;}
+.nav-item{justify-content: flex-end;display: flex;
+flex-direction: column;align-items: center;}
+a {text-decoration: none;}
+/*image wey be icon hover(logo to color)*/
+.nav-item:hover img{filter:brightness(0)saturate(100%)
+    invert(29%)sepia(98%)saturate(2476%)hue-rotate(210deg)
+    brightness(95%) contrast(101%);}
+/*icon name hover(name to color*/
+    .nav-item:hover span{filter:brightness(0)saturate(100%)
+    invert(29%)sepia(98%)saturate(2476%)hue-rotate(210deg)
+    brightness(95%) contrast(101%);}
+    /*svg hover(icon to color)*/
+    .nav-item:hover svg{filter:brightness(0)saturate(100%)
+    invert(29%)sepia(98%)saturate(2476%)hue-rotate(210deg)
+    brightness(95%) contrast(101%);}
